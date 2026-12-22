@@ -2,15 +2,15 @@
 
 **An interactive, evidence-first research atlas of mass protests, political change, and the limits of civil resistance — with Albania at its center.**
 
-[![Website](https://img.shields.io/badge/Interactive_website-LIVE-f16e9e?style=flat-square&labelColor=211820)](https://elonaelon000.github.io/civil-resistance-research/)
+[![Website](https://img.shields.io/badge/Interactive_website-LIVE-f16e9e?style=flat-square&labelColor=211820)](https://elonatarja.github.io/civil-resistance-research/)
 [![Research](https://img.shields.io/badge/Research-pilot_dataset-79717a?style=flat-square&labelColor=211820)](#current-status)
 
-### [**OPEN THE LIVE RESEARCH WEBSITE ↗**](https://elonaelon000.github.io/civil-resistance-research/)
+### [**OPEN THE LIVE RESEARCH WEBSITE ↗**](https://elonatarja.github.io/civil-resistance-research/)
 
-**Live demo:** https://elonaelon000.github.io/civil-resistance-research/  
-**Source code:** https://github.com/elonaelon000/civil-resistance-research
+**Live demo:** https://elonatarja.github.io/civil-resistance-research/  
+**Source code:** https://github.com/elonatarja/civil-resistance-research
 
-The site uses GitHub Pages and reads the same `data/cases.csv` file used by the Python notebook. GitHub's **Pages build and deployment succeeded on 17 October 2026** ([deployment run](https://github.com/elonaelon000/civil-resistance-research/actions/runs/39058668202)).
+The site uses GitHub Pages and reads the same `data/cases.csv` file used by the Python notebook. GitHub's **Pages build and deployment succeeded on 17 October 2026** ([deployment run](https://github.com/elonatarja/civil-resistance-research/actions/runs/39058668202)).
 
 ## The research question
 
@@ -43,7 +43,7 @@ The website presents:
 - **Interactive case files:** observed results, research questions, source links and explicit limitations.
 - **Research hypotheses:** questions about movement participation, institutional behavior, reform implementation and long-term effects — **not predetermined conclusions**.
 
-[**Explore the website →**](https://elonaelon000.github.io/civil-resistance-research/)
+[**Explore the website →**](https://elonatarja.github.io/civil-resistance-research/)
 
 ## Project structure
 
@@ -71,7 +71,7 @@ civil-resistance-research/
 To preview the website, use a local HTTP server (the browser may block reading CSV from a `file://` URL):
 
 ```bash
-git clone https://github.com/elonaelon000/civil-resistance-research.git
+git clone https://github.com/elonatarja/civil-resistance-research.git
 cd civil-resistance-research
 python3 -m http.server 8000
 ```

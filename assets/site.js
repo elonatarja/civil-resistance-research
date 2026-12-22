@@ -224,7 +224,7 @@
       detailBlock('A question for further research', item.comparison_question) +
       '<section class="dialog-block"><h3>Sources to examine</h3>' + caseSourceHTML(item) + '</section>' +
       '<p class="dialog-disclaimer">Original pilot cutoff: 18 October 2026; Albania review: 3 November. Sources and interpretation require independent verification. This case does not establish a causal relationship.</p>' +
-      (item.case_id === 'ALB-2026' || item.case_id === 'ALB-2018' ? '<p><a href="https://github.com/elonaelon000/civil-resistance-research/blob/main/docs/ALBANIA_UPDATE_2026-11-03.md" target="_blank" rel="noopener noreferrer">Read the latest Albania evidence review ↗</a></p>' : '');
+      (item.case_id === 'ALB-2026' || item.case_id === 'ALB-2018' ? '<p><a href="https://github.com/elonatarja/civil-resistance-research/blob/main/docs/ALBANIA_UPDATE_2026-11-03.md" target="_blank" rel="noopener noreferrer">Read the latest Albania evidence review ↗</a></p>' : '');
     if (typeof dialog.showModal === 'function') {
       dialog.showModal();
     } else {
@@ -238,7 +238,7 @@
     document.getElementById('albaniaGrid').innerHTML =
       '<p class="loading-msg">Cases are unavailable. Please try refreshing this page.</p>';
     list.innerHTML = '<div class="empty-state">Could not load the pilot dataset. Open this site through GitHub Pages or a local web server (not a file:// URL). ' +
-      '<a href="https://github.com/elonaelon000/civil-resistance-research/blob/main/data/cases.csv">View the CSV on GitHub ↗</a></div>';
+      '<a href="https://github.com/elonatarja/civil-resistance-research/blob/main/data/cases.csv">View the CSV on GitHub ↗</a></div>';
     count.textContent = 'Dataset unavailable';
   }
 
